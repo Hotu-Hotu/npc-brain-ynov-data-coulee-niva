@@ -1,0 +1,14 @@
+version: 2
+
+# Déclaration à titre de documentation/lineage uniquement. Les modèles Silver lisent les
+# fichiers parquet directement via read_parquet(..., union_by_name=true) dans leur SQL,
+# plutôt que de dépendre du mécanisme source() de dbt-duckdb (comportement plus stable
+# d'une version d'adaptateur à l'autre — cf. docs/data_contract.md).
+sources:
+  - name: bronze
+    description: "Logs bruts de simulation, un fichier parquet par run, écrits par game_loop (npc_brain.py)"
+    tables:
+      - name: turns
+        description: "Une ligne par tour de jeu"
+      - name: runs
+        description: "Une ligne par run (résumé final)"

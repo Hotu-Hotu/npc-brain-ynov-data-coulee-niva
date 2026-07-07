@@ -1,3 +1,13 @@
 .venv
 .env
 .claude
+
+# Artefacts régénérables de la pipeline data (voir docs/data_contract.md)
+data/bronze/
+data/warehouse.duckdb
+data/warehouse.duckdb.wal
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+dbt/.user.yml
+report/output/

@@ -1,0 +1,25 @@
+name: npc_brain
+version: "1.0.0"
+config-version: 2
+
+profile: npc_brain
+
+model-paths: ["models"]
+target-path: "target"
+log-path: "logs"
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+vars:
+  bronze_turns_glob: "../data/bronze/turns/*.parquet"
+  bronze_runs_glob: "../data/bronze/runs/*.parquet"
+
+models:
+  npc_brain:
+    silver:
+      +materialized: table
+      +schema: silver
+    gold:
+      +materialized: table
+      +schema: gold

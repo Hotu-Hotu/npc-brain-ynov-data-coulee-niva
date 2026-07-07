@@ -1,0 +1,15 @@
+# Simulation (npc_brain.py / .ipynb)
+numpy==2.5.0
+openai==2.44.0
+python-dotenv==1.2.2
+pydantic==2.13.4
+ipykernel==7.3.0
+jupyter==1.1.1
+
+# Pipeline data (bronze/silver/gold) — voir docs/data_contract.md
+duckdb==1.5.4
+dbt-core==1.11.12
+dbt-duckdb==1.10.1
+
+# Reporting
+matplotlib==3.11.0
